@@ -792,7 +792,7 @@ $('#ask').addEventListener('submit',async e=>{e.preventDefault();const v=id=>$('
 <script>(function(){
   if(!window.Lenis||matchMedia('(prefers-reduced-motion: reduce)').matches||!matchMedia('(pointer:fine)').matches)return;
   function locked(){var h=getComputedStyle(document.documentElement).overflowY,b=getComputedStyle(document.body).overflowY;return /hidden|clip/.test(h)||/hidden|clip/.test(b)}
-  window.siteLenis=new Lenis({duration:1.15,easing:function(t){return 1-Math.pow(1-t,3)},smoothWheel:true,wheelMultiplier:.9,autoRaf:true,allowNestedScroll:true,
+  window.siteLenis=new Lenis({duration:.95,easing:function(t){return 1-Math.pow(1-t,4)},smoothWheel:true,wheelMultiplier:1,autoRaf:true,allowNestedScroll:true,
     virtualScroll:function(d){return !((d.event&&d.event.defaultPrevented)||locked())}});
 })();
 </script>
